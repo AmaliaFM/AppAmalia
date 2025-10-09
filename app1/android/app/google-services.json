@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1033430350517",
+    "project_id": "amaappudd",
+    "storage_bucket": "amaappudd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1033430350517:android:e0165ccaa615ba74341cfc",
+        "android_client_info": {
+          "package_name": "com.example.app1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBezF5Q5qX0eke13sM3iqPUJ-2tLhCjzB8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
